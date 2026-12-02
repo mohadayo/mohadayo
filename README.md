@@ -5,6 +5,7 @@
 
 <p align="center">
   <a href="https://qiita.com/moha0918_"><img src="https://img.shields.io/badge/Qiita-moha0918__-55C500?style=flat-square&logo=qiita&logoColor=white" alt="Qiita" /></a>
+  <a href="https://mohablog.com"><img src="https://img.shields.io/badge/Blog-mohablog.com-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="Blog" /></a>
   <a href="https://github.com/mohadayo"><img src="https://img.shields.io/badge/GitHub-mohadayo-181717?style=flat-square&logo=github" alt="GitHub" /></a>
 </p>
 
@@ -34,3 +35,11 @@
 - [Claude Code v2.1.311〜v2.1.316｜ultrathink でそのターンだけ xhigh effort に｜週刊Changelog解説](https://qiita.com/moha0918_/items/83875a7189724b35bd91) (2026-11-02)
 - [Claude Code v2.1.303〜v2.1.310｜sandbox の外でシェル起動ファイルが走っていた｜週刊Changelog解説](https://qiita.com/moha0918_/items/9165d1bc8234658ad21e) (2026-10-26)
 <!-- /qiita -->
+
+---
+
+### Blog Posts
+
+- [Claude Code hooksの出力がClaudeに届かない原因と確かめ方](https://mohablog.com/claude-code-hook-output/) (2026-11-21)
+- [Claude Code Code Modeとは？入力トークンが6割減った理由を実測で分解](https://mohablog.com/claude-code-code-mode/) (2026-11-15)
+- [Claude Codeのログイン期限—自動更新で延びないclaude -pの対処法](https://mohablog.com/claude-code-login-expiry/) (2026-11-06)
